@@ -1,0 +1,172 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+<title>Londra</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Raleway">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>
+body,h1,h2,h3,h4,h5,h6 {font-family: "Raleway", Arial, Helvetica, sans-serif}
+.myLink {display: none}
+</style>
+</head>
+<body class="w3-light-grey">
+
+<!-- Header -->
+<header class="w3-display-container w3-content w3-hide-small" style="max-width:1500px">
+  <img class="w3-image" src="londra1.jpg" alt="Londra" width="1500" height="750">
+  <div class="w3-display-middle" style="width:65%">
+    <div class="w3-bar w3-black">
+      <button class="w3-bar-item w3-button tablink" onclick="openLink(event, 'Flight');"><i class="fa fa-plane w3-margin-right"></i>Volo</button>
+      <button class="w3-bar-item w3-button tablink" onclick="openLink(event, 'Hotel');"><i class="fa fa-bed w3-margin-right"></i>Hotel</button>
+      <button class="w3-bar-item w3-button tablink" onclick="openLink(event, 'Car');"><i class="fa fa-car w3-margin-right"></i>Auto</button>
+    </div>
+
+    <!-- Tabella -->
+    <div id="Flight" class="w3-container w3-white w3-padding-16 myLink">
+      <h3>Viaggia con noi</h3>
+      <div class="w3-row-padding" style="margin:0 -16px;">
+        <div class="w3-half">
+          <label>Da</label>
+          <input class="w3-input w3-border" type="text" placeholder="Partenza da">
+        </div>
+        <div class="w3-half">
+          <label>A</label>
+          <input class="w3-input w3-border" type="text" placeholder="Arrivo a">
+        </div>
+      </div>
+      <p><button class="w3-button w3-dark-grey">Verifica le date</button></p>
+    </div>
+
+    <div id="Hotel" class="w3-container w3-white w3-padding-16 myLink">
+      <h3>Trova i migliori hotel</h3>
+      <p>Prenota un hotel con noi e ottieni le migliori tariffe.</p>
+      <p><button class="w3-button w3-dark-grey">Cerca l'hotel</button></p>
+    </div>
+
+    <div id="Car" class="w3-container w3-white w3-padding-16 myLink">
+      <h3>I migliori noleggi auto al mondo!</h3>
+      <p><span class="w3-tag w3-deep-orange">SCONTI!</span> Offerta speciale se prenoti subito: 25% in meno ovunque con CarServiceRentalRUs</p>
+      <input class="w3-input w3-border" type="text" placeholder="Punto di prelievo">
+      <p><button class="w3-button w3-dark-grey">Verifica la disponibilità</button></p>
+    </div>
+  </div>
+</header>
+
+<!-- Contenuti della pagina -->
+<div class="w3-content" style="max-width:1100px;">
+
+  <!-- Migliori offerte -->
+  <div class="w3-container w3-margin-top">
+    <h3>Non perderti le migliori offerte per Londra</h3>
+    <h6>Fino al <strong>50%</strong> di sconto.</h6>
+  </div>
+  <div class="w3-row-padding w3-text-white w3-large">
+    <div class="w3-half w3-margin-bottom">
+      <div class="w3-display-container">
+        <img src="londra2.jpg" alt="Big Ben" style="width:75%">
+        <span class="w3-display-bottomleft w3-padding">Big Ben</span>
+      </div>
+    </div>
+    <div class="w3-half">
+      <div class="w3-row-padding" style="margin:0 -16px">
+        <div class="w3-half w3-margin-bottom">
+          <div class="w3-display-container">
+            <img src="londra3.jpg" alt="Tower Bridge" style="width:100%">
+            <span class="w3-display-bottomleft w3-padding">Tower Bridge</span>
+          </div>
+        </div>
+        <div class="w3-half w3-margin-bottom">
+          <div class="w3-display-container">
+            <img src="londra4.jpg" alt="Buckingham Palace" style="width:100%">
+            <span class="w3-display-bottomleft w3-padding">Buckingham Palace</span>
+          </div>
+        </div>
+      </div>
+      <div class="w3-row-padding" style="margin:0 -16px">
+        <div class="w3-half w3-margin-bottom">
+          <div class="w3-display-container">
+            <img src="londra5.jpg" alt="Tower of London" style="width:100%">
+            <span class="w3-display-bottomleft w3-padding">Tower of London</span>
+          </div>
+        </div>
+        <div class="w3-half w3-margin-bottom">
+          <div class="w3-display-container">
+            <img src="londra6.jpg" alt="Ruota panoramica" style="width:100%">
+            <span class="w3-display-bottomleft w3-padding">Ruota panoramica</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Newsletter -->
+  <div class="w3-container">
+    <div class="w3-panel w3-padding-16 w3-black w3-opacity w3-card w3-hover-opacity-off">
+      <h2>Ricevi subito le migliori offerte!</h2>
+      <p>Ricevi le nostre newsletter.</p>
+      <label>E-mail</label>
+      <input class="w3-input w3-border" type="text" placeholder="Il tuo indirizzo Email">
+      <button type="button" class="w3-button w3-red w3-margin-top">Sottoscrivi</button>
+    </div>
+  </div>
+  
+  <!-- Contatti -->
+  <div class="w3-container">
+    <h2>Contatti</h2>
+    <p>Prenota con noi il tuo prossimo viaggio!</p>
+    <i class="fa fa-map-marker" style="width:30px"></i> Ivrea, TO<br>
+    <i class="fa fa-phone" style="width:30px"></i> Telefono: +39 3568346787<br>
+    <i class="fa fa-envelope" style="width:30px"> </i> Email: rossetorri@gmail.com<br>
+    <form action="/action_page.php" target="_blank">
+      <p><input class="w3-input w3-padding-16 w3-border" type="text" placeholder="Nome" required name="Name"></p>
+      <p><input class="w3-input w3-padding-16 w3-border" type="text" placeholder="Email" required name="Email"></p>
+      <p><input class="w3-input w3-padding-16 w3-border" type="text" placeholder="Messaggio" required name="Message"></p>
+      <p><button class="w3-button w3-black w3-padding-large" type="submit">INVIA IL MESSAGGIO</button></p>
+    </form>
+  </div>
+
+<br>
+  <a href="home.html" class="button"><h3><b>Torna alla schermata iniziale</b></h3></a>
+<br>
+
+  </div>
+
+<!-- Footer -->
+<footer class="w3-container w3-center w3-opacity w3-margin-bottom">
+  <h5>Ci trovi su</h5>
+  <div class="w3-xlarge w3-padding-16">
+    <i class="fa fa-facebook-official w3-hover-opacity"></i>
+    <i class="fa fa-instagram w3-hover-opacity"></i>
+    <i class="fa fa-snapchat w3-hover-opacity"></i>
+    <i class="fa fa-pinterest-p w3-hover-opacity"></i>
+    <i class="fa fa-twitter w3-hover-opacity"></i>
+    <i class="fa fa-linkedin w3-hover-opacity"></i>
+  </div>
+</footer>
+
+<script>
+// Tabs
+function openLink(evt, linkName) {
+  var i, x, tablinks;
+  x = document.getElementsByClassName("myLink");
+  for (i = 0; i < x.length; i++) {
+    x[i].style.display = "none";
+  }
+  tablinks = document.getElementsByClassName("tablink");
+  for (i = 0; i < x.length; i++) {
+    tablinks[i].className = tablinks[i].className.replace(" w3-red", "");
+  }
+  document.getElementById(linkName).style.display = "block";
+  evt.currentTarget.className += " w3-red";
+}
+
+// Click on the first tablink on load
+document.getElementsByClassName("tablink")[0].click();
+</script>
+
+</body>
+</html>
+
